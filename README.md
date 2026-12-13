@@ -26,7 +26,7 @@ A curated list of Chrome extensions that protect your privacy and improve your b
 
 ## Ad Blocking
 
-- [**uBlock Origin**](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) - An efficient, wide-spectrum content blocker that is easy on memory and CPU. *(Note: Chrome is phasing out Manifest V2 extensions. uBlock Origin may become unavailable in future Chrome versions. See uBlock Origin Lite below as the MV3 alternative.)*
+- [**uBlock Origin**](https://github.com/gorhill/uBlock) - An efficient, wide-spectrum content blocker that is easy on memory and CPU. *(No longer installable in Chrome: Chrome has dropped Manifest V2 support and the Chrome Web Store listing has been removed. Use uBlock Origin Lite below; the full version is still available for Firefox.)*
 - [**uBlock Origin Lite**](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) - The Manifest V3 compatible version of uBlock Origin, built to work within Chrome's newer extension framework.
 - [**Ghostery**](https://chromewebstore.google.com/detail/ghostery/mlomiejdfkolichcflejclcbmpeaniij) - Blocks ads, stops trackers, and speeds up websites. Includes detailed tracker information for every page you visit.
 - [**AWAGAM TLD, Domain, and URL Blocker**](https://chromewebstore.google.com/detail/ia-defensa-awagam-tld-dom/efnpgpiffjglnijemnmdkemiliiialbm) - All-purpose blocker that blocks any access to specified URLs; comes with a [converter for EasyList format](https://iadefensa.com/awagam/).
