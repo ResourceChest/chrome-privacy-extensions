@@ -50,6 +50,8 @@ A curated list of Chrome extensions that protect your privacy and improve your b
 - [**Behind The Overlay**](https://chromewebstore.google.com/detail/behind-the-overlay/ljipkdpcjbmhkdjjmbbaggebcednbbme) - Remove annoying pop-ups and overlays from websites with a single click.
 - [**Canvas Blocker (Fingerprint Protect)**](https://chromewebstore.google.com/detail/canvas-blocker-fingerprin/nomnklagbgmgghhjidfhnoelnjfndfpd) - Prevents canvas fingerprinting by spoofing canvas API calls, making it harder for sites to uniquely identify your browser.
 - [**NoScript**](https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm) - Maximum protection for your browser. Allows JavaScript, Flash, and other executable content to run only from trusted domains.
+- [**Am I Being Pwned**](https://chromewebstore.google.com/detail/am-i-being-pwned/amibeingpndbmhcmnjdekhljpjcbjnpl) - Uses LLM agents to scan for malicious and vulnerable extensions.
+- [**PGP Tools - Encrypt, Decrypt & Sign**](https://chromewebstore.google.com/detail/pgp-tools-encrypt-decrypt/pgpcdgggohpbombhkffjoiiafdlfcpgp) - PGP encryption in your sidebar. No permissions required, uses passkeys for encryption at rest so your private keys or contacts are never stored unencrypted.
 
 ## VPN
 
